@@ -1,0 +1,14 @@
+package-as: Solidarity
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+ignore:
+  - tests
+  - test.sh
+  - dist
+  - README.md
+
+optional-dependencies:
+  - summoners-union

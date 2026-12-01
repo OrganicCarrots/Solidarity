@@ -1,0 +1,20 @@
+## Interface: 11509, 16001, 20506, 50504, 120105
+## Title: Solidarity
+## Notes: Vouch for the strangers you'd happily group with again, and see who others vouched for.
+## Author: OrganicCarrots
+## Version: @project-version@
+## SavedVariables: SolidarityDB
+## OptionalDeps: TheSummonersUnion, TheScabList, TheSummonersUnion_Data
+## X-License: MIT
+## X-Curse-Project-ID: 1833168
+## IconTexture: Interface\Icons\Spell_Holy_PrayerOfSpirit
+## AddonCompartmentFunc: Solidarity_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: Solidarity_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: Solidarity_OnAddonCompartmentLeave
+
+UnionHub.lua
+Core.lua
+Share.lua
+Vouch.lua
+UI.lua
+Options.lua
