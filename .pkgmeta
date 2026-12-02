@@ -12,3 +12,4 @@ ignore:
 
 optional-dependencies:
   - summoners-union
+  - the-scab-list
